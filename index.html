@@ -446,7 +446,7 @@
           <a href="#systems">Systems</a>
           <a href="#results">Results</a>
         </nav>
-        <a class="btn small" href="#book">Book a consultation</a>
+        <a class="btn small" href="https://calendly.com/eliasempowersu/free-consultation" target="_blank" rel="noopener noreferrer">Book a consultation</a>
       </div>
     </header>
 
@@ -458,7 +458,7 @@
           <h1>Every call<br />answered<span class="dot">.</span></h1>
           <p class="lede">Prince David Group builds the AI front office for local businesses &mdash; it answers every call, works every lead, books the appointment, and logs it all in your CRM while your team does the real work.</p>
           <div class="hero-ctas">
-            <a class="btn" href="#book">Book a free consultation</a>
+            <a class="btn" href="https://calendly.com/eliasempowersu/free-consultation" target="_blank" rel="noopener noreferrer">Book a free consultation</a>
             <a class="btn ghost" href="#demo">Hear it work</a>
           </div>
           <p class="hero-note">Built for shops, services, clinics, and crews that live on the phone.</p>
@@ -792,20 +792,7 @@
         <div class="wrap">
           <h2 id="book-title">Let&rsquo;s build your<br />front office.</h2>
           <p>One conversation is all it takes to see what it would do for your business.</p>
-          <button class="btn" type="button" id="bookBtn" aria-expanded="false" aria-controls="bookingPanel">Book a free consultation</button>
-
-          <div class="booking-panel" id="bookingPanel" hidden>
-            <form id="bookingForm">
-              <label for="bkName">Your name</label>
-              <input id="bkName" name="name" type="text" autocomplete="name" placeholder="Elias David" />
-              <label for="bkBusiness">Your business</label>
-              <input id="bkBusiness" name="business" type="text" autocomplete="organization" placeholder="Riverside Auto" />
-              <label for="bkPhone">Best number to reach you</label>
-              <input id="bkPhone" name="phone" type="tel" autocomplete="tel" placeholder="(434) 555-0100" />
-              <button class="btn" type="submit" id="copyBtn">Copy my booking request</button>
-              <p class="copy-note" id="copyNote">Copies a ready-to-send request &mdash; paste it into a message to Prince David Group.</p>
-            </form>
-          </div>
+          <a class="btn" href="https://calendly.com/eliasempowersu/free-consultation" target="_blank" rel="noopener noreferrer">Book a free consultation</a>
         </div>
       </section>
     </main>
@@ -939,59 +926,6 @@
             toggle.textContent = open ? "Hide the transcript" : "Read the transcript";
           });
         });
-
-        /* ----- Booking panel: reveal + copy a ready-to-send request ----- */
-        var bookBtn = document.getElementById("bookBtn");
-        var panel = document.getElementById("bookingPanel");
-        var form = document.getElementById("bookingForm");
-        var copyBtn = document.getElementById("copyBtn");
-        var copyNote = document.getElementById("copyNote");
-
-        bookBtn.addEventListener("click", function () {
-          var open = panel.hidden;
-          panel.hidden = !open;
-          bookBtn.setAttribute("aria-expanded", String(open));
-          if (open) {
-            var first = document.getElementById("bkName");
-            if (first) first.focus();
-          }
-        });
-
-        form.addEventListener("submit", function (e) {
-          e.preventDefault();
-          var name = document.getElementById("bkName").value.trim();
-          var business = document.getElementById("bkBusiness").value.trim();
-          var phone = document.getElementById("bkPhone").value.trim();
-          var text =
-            "Hi Prince David Group team — I'd like to book a free 30-minute consultation to see what an AI front office could do for my business.\n\n" +
-            "Name: " + (name || "[your name]") + "\n" +
-            "Business: " + (business || "[your business]") + "\n" +
-            "Best number: " + (phone || "[your number]");
-          function done() {
-            copyBtn.textContent = "Copied — paste it into your message";
-            copyNote.textContent = "Copied to your clipboard.";
-            setTimeout(function () {
-              copyBtn.textContent = "Copy my booking request";
-              copyNote.textContent = "Copies a ready-to-send request — paste it into a message to Prince David Group.";
-            }, 4000);
-          }
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
-          } else {
-            fallbackCopy(text, done);
-          }
-        });
-
-        function fallbackCopy(text, done) {
-          var ta = document.createElement("textarea");
-          ta.value = text;
-          ta.style.position = "fixed"; ta.style.opacity = "0";
-          document.body.appendChild(ta);
-          ta.select();
-          try { document.execCommand("copy"); done(); }
-          catch (err) { copyNote.textContent = "Copy didn't work in this browser — select the text and copy it by hand."; }
-          document.body.removeChild(ta);
-        }
       })();
     </script>
   </body>
