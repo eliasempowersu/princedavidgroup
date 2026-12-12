@@ -330,6 +330,11 @@
       }
       .system h3 { font-family: "Archivo", sans-serif; font-size: 23px; margin: 0; letter-spacing: -0.02em; color: var(--navy); }
       .system p { margin: 0; color: #4c5665; font-size: 16px; }
+      .system .includes {
+        margin: 0; font-size: 13.5px; font-weight: 800; letter-spacing: .05em;
+        color: var(--gold-ink);
+      }
+      .system.dark .includes { color: var(--gold-soft); }
       .system.dark { background: var(--navy); color: #fff; }
       .system.dark h3 { color: #fff; }
       .system.dark p { color: #c3cedd; }
@@ -735,13 +740,13 @@
         <div class="wrap">
           <div class="section-head">
             <h2 id="systems-title">Three systems</h2>
-            <p>Start with one. Grow into all three.</p>
+            <p>One ladder: every package includes everything in the one below it, then adds more.</p>
           </div>
           <div class="systems">
             <article class="system">
-              <span class="tag">INBOUND</span>
+              <span class="tag">LEVEL 1</span>
               <h3>Front Desk</h3>
-              <p>An AI receptionist that answers every call, explains what you do, and books the consultation.</p>
+              <p>Your AI front desk answers every incoming call, explains your services, and books the appointment. You get the light dashboard &mdash; a call log of incoming and outgoing calls, each with its summary &mdash; plus a summary sent to your phone after every call.</p>
               <div class="price-block">
                 <p class="price"><strong>$1,500</strong> setup &middot; + $449/month</p>
                 <p class="price-note">Founding offer: the first 10 clients get a $1,000 setup on any package.</p>
@@ -750,9 +755,10 @@
               </div>
             </article>
             <article class="system">
-              <span class="tag">OUTBOUND</span>
+              <span class="tag">LEVEL 2</span>
               <h3>Lead Management</h3>
-              <p>Every new lead called, qualified, and followed up &mdash; before your competitors even see it.</p>
+              <p class="includes">Everything in Front Desk, plus</p>
+              <p>A follow-up agent that calls back the leads who inquired and never booked. It references their earlier call, offers your current openings, and books them in.</p>
               <div class="price-block">
                 <p class="price"><strong>$1,500</strong> setup &middot; + $449/month</p>
                 <p class="price-note">Founding offer: the first 10 clients get a $1,000 setup on any package.</p>
@@ -762,11 +768,12 @@
             </article>
             <article class="system dark">
               <div class="tag-row">
-                <span class="tag">BOTH</span>
+                <span class="tag">LEVEL 3</span>
                 <span class="pill-complete">COMPLETE</span>
               </div>
               <h3>Front Office</h3>
-              <p>The full system. Every call in, every lead worked, every appointment booked.</p>
+              <p class="includes">Everything in Lead Management, plus</p>
+              <p>Full CRM access &mdash; pipelines, contacts, and complete customer relationship management, so you run the whole relationship, not just the calls.</p>
               <div class="price-block">
                 <p class="price"><strong>$2,000</strong> setup &middot; + $749/month</p>
                 <p class="price-note">Founding offer: the first 10 clients get a $1,000 setup on any package.</p>
